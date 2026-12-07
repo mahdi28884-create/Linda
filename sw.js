@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hesab-shell-v35';
+const CACHE_NAME = 'hesab-shell-v36';
 function fetchTimed(input, options = {}, timeoutMs = 8000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
