@@ -1,6 +1,6 @@
 {
   "name": "hesabkhane-android",
-  "version": "1.7.6",
+  "version": "1.7.8",
   "private": true,
   "dependencies": {
     "@capacitor/android": "^6.1.2",
