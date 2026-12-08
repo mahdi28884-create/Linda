@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hesab-shell-v38';
+const CACHE_NAME = 'hesab-shell-v43';
 function fetchTimed(input, options = {}, timeoutMs = 8000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -11,7 +11,11 @@ const APP_FILES = [
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',
-  './apple-touch-icon.png'
+  './apple-touch-icon.png',
+  './login-screen.png',
+  './signup-screen.png',
+  './login-extended-backdrop.png',
+  './signup-extended-backdrop.png'
 ];
 
 self.addEventListener('install', event => {
